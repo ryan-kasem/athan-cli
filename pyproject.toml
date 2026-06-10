@@ -1,0 +1,18 @@
+[project]
+name = "athan"
+version = "0.1.0"
+description = "A CLI tool for Islamic prayer times"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "click>=8.1.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+athan = "athan.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
